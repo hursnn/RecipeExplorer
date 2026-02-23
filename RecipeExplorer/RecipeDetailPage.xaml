@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RecipeExplorer.RecipeDetailPage"
+             Title="Recipe Details">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Image x:Name="RecipeImage"
+                   HeightRequest="260"
+                   Aspect="AspectFill" />
+
+            <Label x:Name="LblTitle"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   Margin="0,10,0,5"/>
+
+            <Label Text="Category:" FontAttributes="Bold" FontSize="18" />
+            <Label x:Name="LblCategory" />
+
+            <Label Text="Prep Time:" FontAttributes="Bold" FontSize="18" />
+            <Label x:Name="LblPrepTime" />
+
+            <Label Text="Ingredients" FontAttributes="Bold" FontSize="18"/>
+            <Label x:Name="LblIngredients" />
+
+            <Label Text="Instructions" FontAttributes="Bold" FontSize="18"/>
+            <Label x:Name="LblInstructions" />
+
+            <Label Text="Description" FontAttributes="Bold" FontSize="18"/>
+            <Label x:Name="LblDescription" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
